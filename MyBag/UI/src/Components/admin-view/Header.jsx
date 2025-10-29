@@ -28,9 +28,9 @@ export default function Header() {
 
   return (
     <>
-      <header className="container-fluid px-0">
+      <header className="container-fluid px-0" style={{marginTop: 0, paddingTop: 0}}>
         <div className="d-flex align-items-center py-3 bg-background border-bottom">
-          <div className='w-100 d-flex justify-content-between align-items-center ps-5'>
+          <div className='w-100 d-flex justify-content-between align-items-center'>
           {windowWidth <= 800 && (
             <button 
               className='btn btn-dark btn btn-dark-dark me-4' 
@@ -45,7 +45,8 @@ export default function Header() {
               {/* Navigation content can go here */}
             </div>
             <button 
-              className='btn btn-dark btn btn-dark-dark me-4' 
+              className='btn btn-dark btn btn-dark-dark'
+              style={{marginRight: '3rem'}} 
               onClick={handleLogout}
               aria-label="Log out"
             >

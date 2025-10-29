@@ -39,12 +39,12 @@ export default function Dashboard() {
   return (
     <>
       <div className="container-fluid admin-dash" style={{ minHeight: '100vh' }}>
-        <h1 className='h1 text-2xl font-extrabold' style={{fontSize:"2rem", fontWeight:"600"}}>Admin Dashboard</h1>
+        <h1 className='h1 text-2xl font-extrabold' style={{fontSize:"4rem", fontWeight:"600"}}>Admin Dashboard</h1>
         <div className="row mt-4">
           <div className="col-md-4">
             <div className="card">
               <div className="card-body">
-                <h5 className="card-title">Statistics</h5>
+                <h5 className="card-title fw-bold">Statistics</h5>
                 <p className="card-text">Overview of system metrics</p>
               </div>
             </div>
@@ -52,7 +52,7 @@ export default function Dashboard() {
           <div className="col-md-4">
             <div className="card">
               <div className="card-body">
-                <h5 className="card-title">Recent Activity</h5>
+                <h5 className="card-title fw-bold">Recent Activity</h5>
                 <p className="card-text">Latest system events</p>
               </div>
             </div>
@@ -60,13 +60,13 @@ export default function Dashboard() {
           <div className="col-md-4">
             <div className="card">
               <div className="card-body">
-                <h5 className="card-title">Quick Actions</h5>
+                <h5 className="card-title fw-bold">Quick Actions</h5>
                 <p className="card-text">Common admin tasks</p>
               </div>
             </div>
           </div>
         </div>
-          <h4>Carousel Images</h4>
+          <h4 className='mt-4 fs-3'>Carousel Images</h4>
 
         {/* Carousel Images Display */}
         <div className="mt-4 d-flex justify-content-center align-items-center">

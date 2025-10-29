@@ -116,7 +116,7 @@ function ShoppingCheckout() {
   }
 
   return (
-    <div className="d-flex flex-column">
+    <div className="d-flex flex-column" style={{padding: '80px 0px'}}>
       <div
         className="position-relative"
         style={{ height: "300px", width: "100%", overflow: "hidden" }}

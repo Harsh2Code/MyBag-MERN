@@ -49,9 +49,9 @@ const ShoppingOrders = () => {
   }
 
   return (
-    <div className="card mt-5">
+    <div className="card" style={{padding: '80px 0px'}} >
       <div className="card-header">
-        <h5 className="card-title">Order History</h5>
+        <h5 className="card-title" >Order History</h5>
       </div>
       <div className="card-body">
         {orderList && orderList.length > 0 ? (

@@ -3,8 +3,7 @@
 #root {
   min-width: 1280px;
   margin: 0 auto;
-  /* padding: 2rem; */
-  padding-top: 60px; /* Height for fixed navbar */
+  /* padding: 2rem; */ /* Height for fixed navbar */
   /* padding-top: 5rem; Account for fixed navbar */
   text-align: center;
   background-color: white;
@@ -40,7 +39,7 @@ body {
 }
 
 .Canvas {
-  background-color:rgb(214, 214, 214);
+  background-color: #F2F2F2;
   border-radius: 20px;
   padding: 10px;
   padding-bottom: 40px;
@@ -90,11 +89,6 @@ svg, i, .icon {
   fill: rgb(255, 204, 0) !important;
   stroke: black !important;
 } */
-
-body {
-  background-color: #f1c40f;
-  /* overflow: hidden; */
-}
 
 .body {
   position: absolute;
