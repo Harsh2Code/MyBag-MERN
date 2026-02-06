@@ -16,19 +16,19 @@ function ShoppingProductTile({ product, handleGetProductDetails, handleAddtoCart
   };
 
   return (
-    <div className="mb-2 product-tile-container" style={{ height: "100%",width:'14rem', margin: '1rem 2rem', borderRadius: '30px' }}>
+    <div className="product-tile-container" style={{ height: "100%",width:'18rem', borderRadius: '0px' }}>
       <ToastContainer />
       <div
         onClick={() => handleGetProductDetails(product?._id)}
-        className="card d-flex flex-column shadow-s product-tile-card"
-        style={{ width: "240px", height: "100%", marginBottom: "10px", borderRadius: '15px' }}
+        className="card d-flex flex-column product-tile-card"
+        style={{ width: "290px", height: "100%", borderRadius: '0px' }}
       >
-        <div className="position-relative p-1" style={{width: '230px', margin: '0 auto'}}>
+        <div className="position-relative p-1" style={{width: '260px', margin: '1rem auto'}}>
           <img
             src={product.image}
             className="card-img-top product-tile-image"
             alt={product.title || "Product image"}
-            style={{ objectFit: "fit", height: "300px", width: '96%', borderRadius: '9px', margin: '8px auto'}}
+            style={{ objectFit: "fit", height: "360px", width: '96%', borderRadius: '9px', margin: 'auto'}}
           />
           {product.price > 0 && product.price < product.salePrice && (
             <span
@@ -39,7 +39,7 @@ function ShoppingProductTile({ product, handleGetProductDetails, handleAddtoCart
             </span>
           )}
         </div>
-        <div className="card-body d-flex flex-column p-2 flex-grow-1">
+        <div className="card-body d-flex flex-column p-3 flex-grow-1">
           <div>
             <div className="d-flex justify-content-between align-items-center">
               <span className="text-5 font-bold mb-1 d-flex justify-items-start text-sm-start mt-0 p-0 px-2 m-0" style={{ fontSize: "1.3rem", fontWeight: '500' }}>{product.title}</span>
