@@ -1,12 +1,12 @@
-<h1>🧠 SPOTT: Full Stack Social Media Platform</h1>
+<h1>🧠 MyBag: Full Stack E-Commerce Platform</h1>
 “I didn’t choose the bug life. The bug life chose me.”
 
-<button><a href="https://socialmedia-frontend-1tqk.onrender.com/">Take me to Project</a></button>
+<button><a href="https://mybag-ui-mern.onrender.com/">Take me to Project</a></button>
 
-Welcome to SPOTT, the social media platform I built to prove to myself (and the world) that I can wrestle with unfamiliar tech stacks and come out victorious — or at least mildly bruised but wiser.
+Welcome to MyBag, the social media platform I built to prove to myself (and the world) that I can wrestle with unfamiliar tech stacks and come out victorious — or at least mildly bruised but wiser.
 
 <h1>🚀 What Is This?</h1>
-SPOTT is a full-stack social media platform built as a personal challenge and a showcase of my web development skills. Think of it as my digital gladiator arena — where I fought Django, SVGs, and my own sanity.
+SPOTT is a full-stack E-Commerce Platform platform built as a personal challenge and a showcase of my web development skills. Think of it as my digital gladiator arena — where I fought Django, SVGs, and my own sanity.
 
 This project is my way of saying: “Hey mentors, future colleagues, clients, and random internet wanderers — I know my way around web development. And yes, I willingly dove into technologies that previously made me break out in hives.”
 
