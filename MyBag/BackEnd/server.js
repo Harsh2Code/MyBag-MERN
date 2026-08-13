@@ -3,18 +3,18 @@ const express = require('express');
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const cookieParser = require('cookie-parser');
-const connectDB = require('../BackEnd/config/db');
-const Query = require('../BackEnd/models/Query');
+const connectDB = require('./config/db');
+const Query = require('./models/Query');
 
 console.log('MONGO_URI in server.js:', process.env.MONGO_URI);
 
-const { loginUser, registerUser, logoutUser, authMiddleware } = require('../BackEnd/Controllers/auth/auth-controllers');
-const productRoutes = require('../BackEnd/routers/Shop/Product-Routes');
-const adminProductRoutes = require('../BackEnd/routers/admin/products-routes');
-const orderRoutes = require('../BackEnd/routers/Shop/order-routes');
-const cartRoutes = require('../BackEnd/routers/Shop/Cart-routes');
-const addressRoutes = require('../BackEnd/routers/Shop/address-routes');
-const authRoutes = require('../BackEnd/routers/auth/auth-routes');
+const { loginUser, registerUser, logoutUser, authMiddleware } = require('./Controllers/auth/auth-controllers');
+const productRoutes = require('./routers/Shop/Product-Routes');
+const adminProductRoutes = require('./routers/admin/products-routes');
+const orderRoutes = require('./routers/Shop/order-routes');
+const cartRoutes = require('./routers/Shop/Cart-routes');
+const addressRoutes = require('./routers/Shop/address-routes');
+const authRoutes = require('./routers/auth/auth-routes');
 
 const app = express();
 const port = process.env.PORT || 5000;
@@ -23,7 +23,15 @@ const port = process.env.PORT || 5000;
 connectDB();
 
 app.use(cors({
-  origin: ['http://localhost:5173', 'http://localhost:5174', 'https://mybag-ui-mern.onrender.com'],
+  origin: [
+    'http://localhost',
+    'http://localhost:80',
+    'http://localhost:5173',
+    'http://localhost:5174',
+    'http://127.0.0.1',
+    'http://127.0.0.1:80',
+    'https://mybag-ui-mern.onrender.com'
+  ],
   credentials: true,
 }));
 app.use(bodyParser.json({ limit: '10mb' }));

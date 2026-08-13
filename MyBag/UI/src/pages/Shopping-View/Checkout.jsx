@@ -8,6 +8,7 @@ import { createNewOrder } from "../../store/admin/order-slice/orderSlice";
 import { fetchCartItems, clearCartAsync, deleteCartItem } from "../../store/cart-slice/cart-Slice";
 import axios from "axios";
 import { Navigate } from "react-router-dom";
+import { API_BASE_URL } from "../../config/api";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -89,7 +90,7 @@ function ShoppingCheckout() {
         toast.success("Order created successfully.");
         try {
           const cartId = cartItems._id;
-            const clearCartUrl = `https://mybag-server-mern.onrender.com/api/shop/cart/clear/${cartId}`;
+            const clearCartUrl = `${API_BASE_URL}/api/shop/cart/clear/${cartId}`;
             console.log("Calling clear cart API:", clearCartUrl);
             const response = await axios.delete(clearCartUrl);
             console.log("Clear cart response:", response);

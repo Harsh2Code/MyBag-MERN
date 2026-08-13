@@ -1,7 +1,7 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import axios from 'axios';
 
-const API_BASE_URL = 'https://mybag-server-mern.onrender.com';
+import { API_BASE_URL } from "../../../config/api";
 
 const initialState = {
   orders: [],

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { toast, ToastContainer } from 'react-toastify';
+import { API_BASE_URL } from '../../config/api';
 
 export default function ContactUs() {
   const [formData, setFormData] = useState({
@@ -34,7 +35,7 @@ export default function ContactUs() {
     setIsSubmitting(true);
     try {
       // Real API call to submit query to backend
-      const response = await fetch('https://mybag-server-mern.onrender.com/api/queries', {
+      const response = await fetch(`${API_BASE_URL}/api/queries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { toast, ToastContainer } from 'react-toastify';
+import { API_BASE_URL } from '../../config/api';
 
 export default function Queries() {
   const [queries, setQueries] = useState([]);
@@ -12,7 +13,7 @@ export default function Queries() {
     async function fetchQueries() {
       setIsLoading(true);
       try {
-        const response = await fetch('https://mybag-server-mern.onrender.com/api/queries', { credentials: 'include' });
+        const response = await fetch(`${API_BASE_URL}/api/queries`, { credentials: 'include' });
         if (!response.ok) {
           throw new Error('Failed to fetch queries');
         }

@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react'
 import axios from 'axios';
+import { API_BASE_URL } from '../../config/api';
 import { ImageUp, FileImage, X } from 'lucide-react';
 
 export default function ProductImageUpload(props) {
@@ -19,7 +20,7 @@ export default function ProductImageUpload(props) {
     console.log("Uploading file:", props.imageFile);
     const data = new FormData();
     data.append('my_file', props.imageFile );
-    const response = await axios.post("https://mybag-server-mern.onrender.com/api/admin/products/upload-image", data, { withCredentials: true });
+    const response = await axios.post(`${API_BASE_URL}/api/admin/products/upload-image`, data, { withCredentials: true });
     
     console.log("Upload response:", response);
 

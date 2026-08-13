@@ -5,6 +5,7 @@ import { addToCart, fetchCartItems } from "../../store/cart-slice/cart-Slice";
 import StarRatingComponent from '../common/star-rating';
 import { Modal, Button, Toast, ToastContainer } from "react-bootstrap";
 import axios from "axios";
+import { API_BASE_URL } from "../../config/api";
 
 function ProductDetailsDialog({ open, setOpen, productDetails, onClose }) {
   const [rating, setRating] = useState(0);
@@ -26,7 +27,7 @@ function ProductDetailsDialog({ open, setOpen, productDetails, onClose }) {
 
   const fetchReviews = async () => {
     try {
-      const response = await axios.get(`https://mybag-server-mern.onrender.com/api/shop/products/review/${productDetails._id}`);
+      const response = await axios.get(`${API_BASE_URL}/api/shop/products/review/${productDetails._id}`);
       if (response.data.success) {
         setReviews(response.data.data.reviews);
         setAverageReview(response.data.data.averageRating);
@@ -106,7 +107,7 @@ function ProductDetailsDialog({ open, setOpen, productDetails, onClose }) {
     }
     console.log("Submitting review with userId:", user.id, "rating:", rating, "reviewText:", reviewMsg);
     try {
-      const response = await axios.post(`https://mybag-server-mern.onrender.com/api/shop/products/review/${productDetails._id}`, {
+      const response = await axios.post(`${API_BASE_URL}/api/shop/products/review/${productDetails._id}`, {
         userId: user.userId,
         rating,
         reviewText: reviewMsg,
