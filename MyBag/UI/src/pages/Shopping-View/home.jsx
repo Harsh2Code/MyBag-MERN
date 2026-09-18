@@ -264,9 +264,6 @@ function ShoppingHome() {
   {/* Featured Products */ }
       <section id="productDisplaySection" className="py-5">
         <div className="container text-center shadow-l Canvas" style={{boxShadow:' inset 0 6px 12px rgba(0,0,0,0.1)'}} >
-          <h2 className="fw-bolder fs-1 lh-lg mt-4 mb-4 " style={{height: "100px", lineHeight: "100px",fontFamily: "Avenirsystem-ui, Avenir, Helvetica, Arial, sans-serif" }}> COLLECTIONS
-            {/* <pre className="d-flex mt-3 align-items-center mb-3" style={{height: "2px", width: "100%", border: "4px solid grey", borderRadius: "10px"}}></pre> */}
-          </h2>
           <div className="d-flex flex-wrap justify-content-center" style={
             {
               width: '90%',

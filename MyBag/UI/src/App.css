@@ -51,7 +51,7 @@ body {
   /* height: 300px; */
   padding: 20px 0;
   margin-left: 0px;
-  width: 96vw;
+  width: 100vw !important;
   background-color: rgb(21, 21, 21);
   color: white;
 }

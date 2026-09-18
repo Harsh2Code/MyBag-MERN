@@ -28,7 +28,7 @@ function ShoppingProductTile({ product, handleGetProductDetails, handleAddtoCart
             src={product.image}
             className="card-img-top product-tile-image"
             alt={product.title || "Product image"}
-            style={{ objectFit: "fit", height: "360px", width: '96%', borderRadius: '9px', margin: 'auto'}}
+            style={{ objectFit: "fit", height: "360px", width: '96%', borderRadius: '2px', margin: 'auto'}}
           />
           {product.price > 0 && product.price < product.salePrice && (
             <span
